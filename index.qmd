@@ -18,7 +18,7 @@ categoryKeys = Object.keys(data)
 mutable selectedCategory = categoryKeys[0]
 ```
 
-**1. Select a Category:**
+**Select a Category:**
 
 ```{ojs}
 //| echo: false
