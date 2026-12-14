@@ -1,10 +1,10 @@
 ---
-title: "EcoCast Downloads"
+title: "WhaleWatch2 Downloads"
 ---
 
-![](products/flyers/EcoCast_ecocastrisk_latest_mean_product.png)
+![](products/latest_week/latest.png)
 
-[Full Size Image](products/flyers/EcoCast_ecocastrisk_latest_mean_product.png)
+[Full Size Image](products/latest_week/latest.png)
 
 <hr>
 

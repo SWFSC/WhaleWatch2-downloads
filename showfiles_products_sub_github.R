@@ -1,10 +1,10 @@
 library(jsonlite)
 
 types <- list(
-  list(name = "latest", desc = "Latest week flyers", has_subdirs = FALSE),
-  list(name = "flyers", desc = "Flyers", has_subdirs = TRUE),
+  list(name = "latest_week", desc = "Latest week flyers", has_subdirs = FALSE)
+#  list(name = "flyers", desc = "Flyers", has_subdirs = TRUE),
 #  list(name = "img", desc = "Images", has_subdirs = TRUE),
-  list(name = "rasters", desc = "Rasters", has_subdirs = TRUE)
+#  list(name = "rasters", desc = "Rasters", has_subdirs = TRUE)
 )
 
 upper_dir <- "products"
