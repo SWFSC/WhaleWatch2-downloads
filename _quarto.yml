@@ -1,11 +1,11 @@
 project:
   type: website
   resources:
-    - "product_files_github.json"
+    - "data/product_files_github.json"
     - "products/**"
 
 website:
-  title: "EcoCast Downloads"
+  title: "WhaleWatch2 Downloads"
   navbar:
     left:
       - href: index.qmd
@@ -14,8 +14,8 @@ website:
         text: Archived
     background: "#276189"
     logo: "images/noaa_logo.png"
-    logo-alt: "EcoCast Website"
-    logo-href: "https://coastwatch.pfeg.noaa.gov/ecocast/"
+    logo-alt: "WhaleWatch2 Website"
+    logo-href: "https://coastwatch.pfeg.noaa.gov/projects/whalewatch2/"
   favicon: "images/favicon.ico"
   back-to-top-navigation: true
   page-footer:
