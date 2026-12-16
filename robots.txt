@@ -1,1 +1,1 @@
-Sitemap: https://lmdewitt.github.io/WhaleWatch2-downloads/sitemap.xml
+Sitemap: https://SWFSC.github.io/WhaleWatch2-downloads/sitemap.xml
