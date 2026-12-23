@@ -61,7 +61,11 @@
           "blwh_flyer_2026-12-09.png",
           "blwh_flyer_2026-12-10.png",
           "blwh_flyer_2026-12-11.png",
-          "blwh_flyer_2026-12-12.png"
+          "blwh_flyer_2026-12-12.png",
+          "blwh_flyer_2026-12-13.png",
+          "blwh_flyer_2026-12-14.png",
+          "blwh_flyer_2026-12-15.png",
+          "blwh_flyer_2026-12-16.png"
         ]
       }
     }
@@ -94,7 +98,11 @@
       "blwh_ensemble_2026-12-09.tif",
       "blwh_ensemble_2026-12-10.tif",
       "blwh_ensemble_2026-12-11.tif",
-      "blwh_ensemble_2026-12-12.tif"
+      "blwh_ensemble_2026-12-12.tif",
+      "blwh_ensemble_2026-12-13.tif",
+      "blwh_ensemble_2026-12-14.tif",
+      "blwh_ensemble_2026-12-15.tif",
+      "blwh_ensemble_2026-12-16.tif"
     ]
   },
   "rasters": {
@@ -187,7 +195,15 @@
           "blwh_ensemble_2026-12-11.nc",
           "blwh_ensemble_2026-12-11.tif",
           "blwh_ensemble_2026-12-12.nc",
-          "blwh_ensemble_2026-12-12.tif"
+          "blwh_ensemble_2026-12-12.tif",
+          "blwh_ensemble_2026-12-13.nc",
+          "blwh_ensemble_2026-12-13.tif",
+          "blwh_ensemble_2026-12-14.nc",
+          "blwh_ensemble_2026-12-14.tif",
+          "blwh_ensemble_2026-12-15.nc",
+          "blwh_ensemble_2026-12-15.tif",
+          "blwh_ensemble_2026-12-16.nc",
+          "blwh_ensemble_2026-12-16.tif"
         ]
       }
     }
